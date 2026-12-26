@@ -9,4 +9,12 @@ node event-demo.js
 ```
 
 ## Result
-<write in your own words after running it: what printed first, and which order could change>
+Hello, Student!
+Exit event received with code 0.
+Listener 1: button clicked
+Listener 2: update interface
+1. Synchronous start
+5. Synchronous end
+2. process.nextTick callback
+4. setImmediate callback
+3. setTimeout callback
