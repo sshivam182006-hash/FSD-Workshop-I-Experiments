@@ -12,3 +12,4 @@
 | 3 | Creating a Basic HTTP Server Using Node.js | [Experiment-03-HTTP-Server](Experiment-03-HTTP-Server) |
 | 4 | Building a Basic GraphQL API | [Experiment-04-GraphQL-API](Experiment-04-GraphQL-API) |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | [Experiment-05-CRUD-Routes](Experiment-05-CRUD-Routes) |
+| 6 | Express Server Serving Separate HTML Pages | [Experiment-06-Express-HTML-Pages](Experiment-06-Express-HTML-Pages) |
