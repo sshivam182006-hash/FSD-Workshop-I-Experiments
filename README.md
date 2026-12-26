@@ -18,3 +18,4 @@
 | 9 | Developing a REST API Using Express and MongoDB | [Experiment-09-REST-API](Experiment-09-REST-API) |
 | 10 | Version Control and GitHub Submission | [Experiment-10-Git-GitHub](Experiment-10-Git-GitHub) |
 | 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | [Experiment-11-Docker](Experiment-11-Docker) |
+| 12 | Student Management System Using MERN, Docker and Render (Value Added) | [Experiment-12-MERN-Student-System](Experiment-12-MERN-Student-System) |
