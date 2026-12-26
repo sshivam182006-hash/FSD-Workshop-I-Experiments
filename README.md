@@ -17,3 +17,4 @@
 | 8 | MongoDB CRUD Operations Using mongosh | [Experiment-08-Mongosh-CRUD](Experiment-08-Mongosh-CRUD) |
 | 9 | Developing a REST API Using Express and MongoDB | [Experiment-09-REST-API](Experiment-09-REST-API) |
 | 10 | Version Control and GitHub Submission | [Experiment-10-Git-GitHub](Experiment-10-Git-GitHub) |
+| 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | [Experiment-11-Docker](Experiment-11-Docker) |
