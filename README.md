@@ -9,3 +9,4 @@
 |---|---|---|
 | 1 | Node.js Event-Driven Programming and Event Loop | [Experiment-01-Event-Loop](Experiment-01-Event-Loop) |
 | 2 | File Handling Using the Node.js fs Module | [Experiment-02-File-Handling](Experiment-02-File-Handling) |
+| 3 | Creating a Basic HTTP Server Using Node.js | [Experiment-03-HTTP-Server](Experiment-03-HTTP-Server) |
